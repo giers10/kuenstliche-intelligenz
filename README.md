@@ -39,7 +39,7 @@ Spannend ist der nächste Schritt: Bewegungen von Robotern (und hier sprach nun 
 Ich habe 2015 damit begonnen einen künstlichen "Künstler" zu bauen, also eine automatisch und per Zufallsfaktoren immer neue Bilder generierende Software und Hardware, welche Bilder aus dem Internet herunterlädt stark verfremdet (der Verfremdungsprozess ist einsehbar) und anschließend wieder ins Internet hochlädt und zum Verkauf anbietet.  
 Der Name: Gerkzeuk, inspiriert vom Tool "Werkzeukk" von der deutschen Demo-Gruppe Farbrausch, welches generative Computergraphikprogramme die so effektiv wie möglich für unterschiedliche Hardware funktionieren erzeugt.  
 
-![Gerkzeuk](Resourcen/gerkzeuk.png)  
+![Gerkzeuk](gerkzeuk.png)  
 Projektseite von Gerkzeuk: [Link](https://victorgiers.com/wp/content/project/gerkzeuk/)  
 Internetseite / Webshop von Gerkzeuk: [Link](https://www.victorgiers.com/gerkzeuk)  
 
@@ -51,14 +51,14 @@ Wir experimentierten gemeinsam an dieser Wahnsinns-Idee. Sie generierte einen Da
 
 Ausschnitt aus der "selbsterlernten" Datenbank des Chatbots ("Talk-System")  
 
-![Talk](Resourcen/talk.png)  
+![Talk](talk.png)  
 Projektseite des "Talk"-Systems: [Link](https://victorgiers.com/wp/content/project/talk/)  
 
 Es ging also absolut darum die Maschine zu vermenschlichen, und ich wollte diese Aufgabe erfüllen, bevor es zur Ausstellung beim Kunstsammler kam.
 
 Auch ein Medium für dieses "Wesen" wurde als Teamprojekt an der HBK Saar 2017 realisiert - die "Pepper's Ghost Kristalle", welche virtuelle Entitäten in den Raum holen durch eine sechs-dimensionale Pseudoholografie, jeweils realisiert durch Pepper's Ghost-Effekt:  
 
-![Pepper's Ghost Kristalle](Resourcen/pepper.jpg)  
+![Pepper's Ghost Kristalle](pepper.jpg)  
 Projektseite der Pepper's Ghost Kristalle: [Link](https://victorgiers.com/wp/content/project/peppers-ghost-kristalle/)  
 
 Hiermit waren die Rahmenbedingungen für einen virtuellen Humanoiden gegeben, der auf mehreren Ebenen die Uncanny Valley in der Interaktion mit Maschinen überschreiten würde.  
@@ -75,7 +75,7 @@ So kam es immer noch nicht zur geplanten Ausstellung. Das Projekt konnte ohne Ge
 Nun habe ich mich Rahmen des Masterstudiums doch dazu bewegt das Projekt abzuschließen, in dem ich der Maschine doch, wenn auch nur ein einziges Mal, ein Gesicht und einen Namen gab.  
 Iris:  
 
-![Iris von Gerkzeuk](Resourcen/iris.png)
+![Iris von Gerkzeuk](iris.png)
 
 Projektseite von "Iris": [Link](https://victorgiers.com/wp/content/project/talk/)  
 Internetseite von "Iris": [Link](victorgiers.com/iris)  
@@ -92,7 +92,7 @@ Die ehemals autonom erzeugten und verkauften Bilder werden auf die Maschine proj
 Ausgehend von meinen Erkenntnissen zum Thema der "KI" und der virtuellen Humanoiden vom vorherigen Thema ist meine Motivation für diese Arbeit eine kunstkritische.  
 Es ist kein Kusntwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz ist Kunst.  
 
-![Puppe](Resourcen/puppe.png)
+![Puppe](puppe.png)
 
 Durch zwei Servomotoren, welche von einem Mikrocontroller in zufälligen zeitlichen Sequenzen angesteuert werden, wird eine humanoide Marionette kontrolliert.   
 Auf der Black-Box befinden sich Sticker, welche den Hype um das Thema "KI" repräsentieren: Zitate aus "The Matrix", ein Terminator- so wie ein Elon Musk-Kopf, HAL 9000 usw.  
