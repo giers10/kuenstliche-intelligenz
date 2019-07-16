@@ -34,6 +34,14 @@ Zum Ende des Vortrags nahm er 10 Minuten, in denen er auf ethische Problem- und 
 Michael van de Panne von der University of British Columbia stellte in seinem Vortrag  "Learning To Move" Projekte seiner Schule mit dem Thema "Deep Reinforcement Learning for Skilled Simulated Characters and Robots" vor.
 Die Bilder von 3D-Charakteren die in einer Physik-simulativen Umgebung das Stehen, Laufen und Hindernisse überwinden erlernen sind bekannt. Neu ist der Einsatz dessen in der Produktionspipeline. Motion Capture kann durch AI Bewegungen eines Menschen von einem Video weniger Sekunden dessen auf ein virtuelles humanoides Skelett-Rig übertragen - man kann schon seit Längerem virtuelle Charaktere wie im Puppenspiel durch die Bewegung des eigenen Körpers in Echtzeit animieren. Neu ist dass diese Animations-Loops nun direkt von einem kurzen, 2-dimensionalem Video (ohne stereoskope oder mit Infrarot ausgestatteter Kamera oder Motion-Capture-Anzug, wie bisher nötig) erkannt werden und in sofort nutzbare Motion-Capture-Daten umgewandelt werden kann. Das ist praktisch.  
 Spannend ist der nächste Schritt: Bewegungen von Robotern (und hier sprach nun ein Mann von Boston Dynamics) werden in virtuellen Räumen mit simulierter Physik, bildlich einsichtig wie ein Videospiel, "erlernt". Die Implementierung von physikalischen Gesetzmäßigkeiten in den Computer scheint also exakt.  
+  
+---
+  
+Vilém Flusser zur Nächstenliebe im jüdisch-/christlichen Menschenbild und dem daraus resultierenden Bilderverbot aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtube.com/watch?v=QbVW0hTkiAc)":  
+“Der Schöpfer hat uns nach seinem eigenen Ebenbild geschaffen, das heist, die Idee ist, er hat ein Stück Ton genommen (das heist hebräisch “Adamar”) und hat sich selbst darin irgendwie kopiert und so weiter, seinen Hauch hinein gehaucht und wir sind lebendig geworden. Und dadurch, wenn wir das Antlitz des Anderen betrachten sehen wir das Ebenbild Gottes.  
+Wenn wir also zu Gott heraus wollen, aus der Welt, und wenn wir Gott, über die Welt hinweg, über alle Dinge lieben sollen, wenn wir die Welt verachtend, über die Dinge hinweg, Gott lieben sollen, dann können wir das nur tun durch das Antlitz des Nächsten - denn im Nächsten, so wie er vor uns steht, ersehen wir, wie Gott ist.  
+Der Nächste ist nicht irgend ein Mensch - der Nächste ist mein Anderer. Mein Anderer, so wie ich der Andere des Nächsten bin! Und in diesem Verhältnis des Erkennens, des Anerkennens des Anderen, durch das sich-selbst-erkennen im Anderen, können wir Gott lieben, und das ist die einzige Methode. Die einzige Methode Gott zu lieben ist die Nächstenliebe.  
+Das ist die Erklärung für das Bilderverbot. Denn alle übrigen Bilder sind Bilder von Geschöpfen - also von der Schöpfung! Also sündig!"
 
 ## Projekt 1: Gerkzeuk / IO-Tools / Pepper's Ghost Kristalle / Iris
 Ich habe 2015 damit begonnen einen künstlichen "Künstler" zu bauen, also eine automatisch und per Zufallsfaktoren immer neue Bilder generierende Software und Hardware, welche Bilder aus dem Internet herunterlädt stark verfremdet (der Verfremdungsprozess ist einsehbar) und anschließend wieder ins Internet hochlädt und zum Verkauf anbietet.  
@@ -104,4 +112,20 @@ Ich hoffe, selbst eine Pflanze, die rein synthetisches DNA in sich trägt und de
 
 Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vorstufe zum simulierten Charakter. Ich meine mit simuliertem Charakter einen “NPC” oder Roboter – also eine “Menschsimulationen” die über die vorher angesprochenen Aspekte hinaus interaktiv ist. Hierüber wurde noch äußerst wenig gesprochen im Vergleich dazu, wie viel daran gearbeitet wird. Ich möchte meinen es sei mittlerweile sogar schon eine weitere Stufe der Künstlichkeit hinzugekommen, die erreicht wird, wenn die Interaktion unvorhersehbar wird. Erst diese Unvorhersehbarkeit lässt den simulierten Charakter lebendig erscheinen. Sie lässt sich durch Zufallsfaktoren oder unverständlich große Komplexität (z.B. bekannt von neuester “AI”-Technologie aber auch von Defekten (-> z.B. Glitch)) erzeugen. Mehr zur “Unvorhersehbarkeit” aka dem “verborgenen Kausalkettenglied” aka “Magie” hier. Auch durch diesen Komplex entsteht heutzutage immer öfter die Annahme so ein Wesen könnte bewusst oder gar lebendig sein.  
 
-Ich glaube, Dr. Frankenstein wäre eher Gentechniker als Informations- oder Elektrotechniker geworden.  
+## Projekt 3: Empathy
+Wie kann nun also der Fokus weg von der Maschine zurück auf die Menschen geführt werden?  
+Ausgehend von einem Workshop bei Jillian Scott haben Emma Zerial, Nadija Morenko und ich einige Konzepte zu diesem Thema gemacht mit einer allgemeineren grundlegenden Fragestellung ("Wie kann man Menschen Menschen gegenüber öffnen?").  
+Wie funktioniert dieser Fokus?  
+Betrachtung von Spiegelneuronen (3D Rendering)  
+  
+![Empathische Puppe1](empathic_puppet_1.jpg)  
+  
+Als interaktive WebGL-Applikation welche mit Webcam funktioniert / "spiegelt":  
+[Empathische Puppe 2 - https://www.victorgiers.com/puppet/](https://www.victorgiers.com/puppet/)  
+  
+
+
+---
+
+Ich nutze die Begrifflichkeit "Dr. Frankensteinschen Motivation" um den Willen künstliche Humanoide zu erschaffen zu beschreiben.  
+Dr. Frankenstein war kein Autor und kein Künstler, und, obgleich im damaligen Roman die Elektrotechnik beschrieben wird um das Monster zu "beseelen", wäre er nach heutigem Stand  vielleicht eher als Gentechniker statt als Informations- oder Elektrotechniker beschrieben worden.  
