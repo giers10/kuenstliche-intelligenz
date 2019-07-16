@@ -1,5 +1,5 @@
-### "Künstliche Intelligenz"
-#### Zum Begriff
+# "Künstliche Intelligenz"
+## Zum Begriff
 „Künstliche Intelligenz“ sind zwei so diffuse Begriffe, dass der Bedeutung ihrer Kombination alles unterstellt werden kann.  
 Was ist künstlich? Was ist Intelligenz? Beide Terme lassen auf keine fixe Idee eines natürlichen Dinges schließen.  
 Es gibt keinen keinen fixen Schwellenwert zwischen „natürlich“ und „künstlich“.  
@@ -14,7 +14,7 @@ Nees Antwortete nach kurzer Überlegung: 'Ja natürlich! Wenn Sie mir sagen, wie
 Wir wissen nicht wie wir malen. Diese Frage hat also ein für alle mal in meinem Leben die Frage nach der künstlichen Intelligenz geklärt.  
 Es gibt keine künstliche Intelligenz, es ist unmöglich, und es ist dumm darüber zu sprechen, wenn nicht gemeint ist: 'Die Art intelligenten Verhaltens die wir erklärt haben, die wir so explizit ausdrücken können, dass wir sie selbst in Programmen beschreiben können, also komputable Funktionen.' - Aber Mathematiker wissen dass es viel mehr Funktionen in unserer Welt gibt als in der Computerwelt. Das ist kein Glaube, das ist ein mathematischer Beweis. Die Welt ist voller Funktionen, unendlich viele, nur eine kleine Anzahl davon sind 'computable'. Aber die 'non-computable' Funktionen sind unendlich, unendlich-fach mehr! Es gibt dort also keine Gefahr. Wir benutzen Maschinen, und was auch immer wir mit denen machen, das müssen sie tun. Selbst wenn ich nicht genau verstehe was mein Programm macht."  
 
-#### Virtuelle Humanoide
+## Virtuelle Humanoide
 Wo liegt der Unterschied zwischen virtuellen Charakteren, die dadurch, dass ihre Darstellungen von einem logischen System gesteuert werden, intelligent zu agieren erscheinen, und anderen fiktiven Charakteren wie Buchautoren, Puppenspieler oder Character-Designer sie erschaffen, welche nicht über ein solches System verfügen?  
 Google beauftragt Künstler von heute mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden ([Link](https://medium.com/artists-and-machine-intelligence/artists-machine-intelligence-grants-2019-request-for-proposals-7a91e73cf0a7)). Hier sollen wohl (auch) Computersysteme entstehen, welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
 Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen ("Watching AI Slowly Forget a Human Face Is Incredibly Creepy" - [Link](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)). Dies funktioniert, weil man nicht weiß, wie das natürliche Vorbild funktioniert.  
@@ -35,7 +35,7 @@ Michael van de Panne von der University of British Columbia stellte in seinem Vo
 Die Bilder von 3D-Charakteren die in einer Physik-simulativen Umgebung das Stehen, Laufen und Hindernisse überwinden erlernen sind bekannt. Neu ist der Einsatz dessen in der Produktionspipeline. Motion Capture kann durch AI Bewegungen eines Menschen von einem Video weniger Sekunden dessen auf ein virtuelles humanoides Skelett-Rig übertragen - man kann schon seit Längerem virtuelle Charaktere wie im Puppenspiel durch die Bewegung des eigenen Körpers in Echtzeit animieren. Neu ist dass diese Animations-Loops nun direkt von einem kurzen, 2-dimensionalem Video (ohne stereoskope oder mit Infrarot ausgestatteter Kamera oder Motion-Capture-Anzug, wie bisher nötig) erkannt werden und in sofort nutzbare Motion-Capture-Daten umgewandelt werden kann. Das ist praktisch.  
 Spannend ist der nächste Schritt: Bewegungen von Robotern (und hier sprach nun ein Mann von Boston Dynamics) werden in virtuellen Räumen mit simulierter Physik, bildlich einsichtig wie ein Videospiel, "erlernt". Die Implementierung von physikalischen Gesetzmäßigkeiten in den Computer scheint also exakt.  
 
-#### Projekt 1: Gerkzeuk / IO-Tools / Pepper's Ghost Kristalle / Iris
+## Projekt 1: Gerkzeuk / IO-Tools / Pepper's Ghost Kristalle / Iris
 Ich habe 2015 damit begonnen einen künstlichen "Künstler" zu bauen, also eine automatisch und per Zufallsfaktoren immer neue Bilder generierende Software und Hardware, welche Bilder aus dem Internet herunterlädt stark verfremdet (der Verfremdungsprozess ist einsehbar) und anschließend wieder ins Internet hochlädt und zum Verkauf anbietet.  
 Der Name: Gerkzeuk, inspiriert vom Tool "Werkzeukk" von der deutschen Demo-Gruppe Farbrausch, welches generative Computergraphikprogramme die so effektiv wie möglich für unterschiedliche Hardware funktionieren erzeugt.  
 
@@ -88,7 +88,7 @@ Gerkzeuk ist kaputt und wird auf der Absolventenausstellung nicht als "Maschine 
 Die ehemals autonom erzeugten und verkauften Bilder werden auf die Maschine projiziert, die Lüfter extern betrieben und so weiter, so, dass klar wird, dass die Maschine "tot ist", aber "künstlich am Leben gehalten wird".  
 
 
-#### Projekt 2: Ohne Titel
+## Projekt 2: Ohne Titel
 Ausgehend von meinen Erkenntnissen zum Thema der "KI" und der virtuellen Humanoiden vom vorherigen Thema ist meine Motivation für diese Arbeit eine kunstkritische.  
 Es ist kein Kusntwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz ist Kunst.  
 
@@ -98,7 +98,7 @@ Durch zwei Servomotoren, welche von einem Mikrocontroller in zufälligen zeitlic
 Auf der Black-Box befinden sich Sticker, welche den Hype um das Thema "KI" repräsentieren: Zitate aus "The Matrix", ein Terminator- so wie ein Elon Musk-Kopf, HAL 9000 usw.  
 Inspirierend hierfür war neben den oben genannten Aspekten, die Erkenntnis, dass der Kopf der Videospielfirma Nintendo, Shigeru Miyamoto, so wie der Kopf der bekannten Videospielserie "The Legend of Zelda" Eiji Aonuma nach eigenen Angaben leidenschaftliche Puppenspieler sind.  
 
-##### Homunkulus
+### Homunkulus
 Das Thema des Homunkulus, des künstlichen Menschen, existiert schon ewig. Menschen wollen Menschen und Leben nicht nur auf natürlichem Wege, sondern auch künstlich erschaffen. Wir können das jetzt durch Gentechnik.  
 Ich hoffe, selbst eine Pflanze, die rein synthetisches DNA in sich trägt und deren Gensequenzen von einer AI assembliert wurden, die bis sie zum Spross wurde im Reagenzglas lebte, die also zu 100% keine organischen Vorfahren / Erschaffer hat, ist Teil unserer Familie. Künstliche Charaktere, die von Autoren oder Character Designern entworfen wurden, sind ebenfalls Teil der Familie geworden, Fantasiefreunde zum Beispiel.  
 
