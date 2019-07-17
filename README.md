@@ -188,7 +188,7 @@ Als interaktive WebGL-Applikation welche mit Webcam funktioniert / "spiegelt":
 [Empathische Puppe 2 - https://www.victorgiers.com/puppet/](https://www.victorgiers.com/puppet/)  
    
 Dieses Puppenspiel ist inspiriert von den Spiegelneuronen.  Wir haben diese Neuronen in unseren Gehirnen, welche für unsere Empathie verantwortlich sind.  
-Hiermit haben wir die Fähigkeit bewusst oder unterbewusst zu imitieren was andere tun, vorranging Menschen oder Tiiere mit Gesicht, jedoch auch mit Dingen. Wir können hiermit prinzipiell alles als Teil von uns oder unserem Rudel wahrnehmen, wir können also alles lieben, was sehr schön ist. Wenn wir es aber vorziehen Dinge zu lieben statt Menschen halte ich dies nicht mehr für schön.  
+Hiermit haben wir die Fähigkeit bewusst oder unterbewusst zu imitieren was andere tun, vorranging Menschen oder Tiere mit Gesicht, jedoch auch mit Dingen. Wir können hiermit prinzipiell alles als Teil von uns oder unserem Rudel wahrnehmen, wir können also alles lieben, was sehr schön ist. Wenn wir es aber vorziehen Dinge zu lieben statt Menschen halte ich dies nicht mehr für schön.  
 Ich kenne zum Beispiel einige Menschen die es bevorzugen ihr Smartphone zu streicheln anstelle von anderen Menschen, oder sich in diesem Kommunikationssubstitut besser verstanden fühlen als von anderen Menschen, oder dieses Gerät als Ruheort nutzen.  
 Ich würde es bevorzugen mit echten Menschen zu arbeiten als schon wieder mit Puppen oder solchen Dingen, vor Allem nicht mit Maschinen, wie dieser Puppe hier.  
 Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönlich begegnen und einander näher kommen können, zum Beispiel durch das gemeinsame Spielen.  
