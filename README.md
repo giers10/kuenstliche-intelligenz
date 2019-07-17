@@ -49,7 +49,7 @@ aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtub
   
 #### Von der Schöpfung
 "Die Welt ist eine Schöpfung. Das heist sie ist ein Kunstwerk, ein Gesamtkunstwerk, und hat einen Author, einen Schöpfer.  
-Und wir sind Geschöpf(t)e. Das heist, auch wir haben diesen selben Author, und wir befinden uns mitten in der Schöpfung. Wir sind Kunstwerke, die mitten im Gesamtkunstwerk stehen.  
+Und wir sind Geschöpfe. Das heist, auch wir haben diesen selben Author, und wir befinden uns mitten in der Schöpfung. Wir sind Kunstwerke, die mitten im Gesamtkunstwerk stehen.  
 Und das Gesamtkunstwerk hat eine einzige Absicht: Die göttliche Absicht, die das Kunstwerk hergestellt hat, hat die Absicht uns hinein zu stellen, und zwar, damit wir darauf hereinfallen wenn wir uns auf die Welt, auf die Schöpfung, einlassen.  
 Die Schöpfung ist eine Serie von Fußfallen, von Schlingen, die der Teufel ausgelegt hat, um uns von unserer eigentlichen Heimat, nämlich dem Schöpfer, um uns aus diesem Weg abzuleiten, uns zu verleiten.  
 Und wir haben dieses Jammertal, dieses Tränental der Schöpfung zu durchkreuzen, um die Reifeprüfung des Todes abzulegen.  
