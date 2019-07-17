@@ -181,7 +181,7 @@ Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönl
   
 ## Projekt 4: aitheism.net
   
-[http://www.aitheism.net](http://www.aitheism.net)
+[http://www.aitheism.net](http://www.aitheism.net)  
 Eine Informations- und Diskussionsplattform im Internet über neue religiöse Bewegungen, welche auf dem Mythos der "künstlichen Intelligenz" fußen.  
 Übersetzung des "Wilkommens-Textes" auf Deutsch.
   
