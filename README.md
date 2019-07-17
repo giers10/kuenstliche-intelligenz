@@ -9,7 +9,7 @@ Es gibt keinen keinen fixen Schwellenwert zwischen „natürlich“ und „küns
 Und wie Intelligenz funktioniert, und sei es „nur“ die menschliche: Die Neurowissenschaft konnte bisher nicht aufzeigen wie sie funktioniert.  
 Auch impliziert „Künstlichkeit“ die Möglichkeit, Kunst zu sein - „künstliche Intelligenz“ darf also unter die Freiheit der Kunst fallen.  
   
-Auf einer Exkursion zur FMX 2019 von der HBK Saar gab es einen sehr interessanten, ganztägigen Block zum Thema von [Andrew Glassner](https://www.glassner.com/).  
+Auf einer Exkursion zur FMX 2019 von der HBK Saar gab es einen sehr interessanten, ganztägigen Block zum Thema "AI" hauptsächlich aus technischer und auch, wenn auch kürzer, aus moralischer Perspektive von [Andrew Glassner](https://www.glassner.com/).  
 Er gab hier einen fast 3-stündigen "Crash Course in Deep Learning", welcher sehr visuell die komplette Entwicklungspipeline von State of the Art AI vorstellte. Er beteuerte  hierbei immer wieder, dass man sich der Fälsche der Begriffe bewusst sein muss: "Das ist keine Intelligenz, das heist nur so!" "Ich hasse es, dass ich jetzt von 'Neuronen' sprechen muss!" etc.  
   
 Ich zitiere Frieder Nake vom Eyeo Festival 2014, frei übersetzt ([Link zum Video](https://vimeo.com/104315361)):  
