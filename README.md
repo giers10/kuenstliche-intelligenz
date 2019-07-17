@@ -183,16 +183,16 @@ Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönl
   
 [http://www.aitheism.net](http://www.aitheism.net)
 Eine Informations- und Diskussionsplattform im Internet über neue religiöse Bewegungen, welche auf dem Mythos der "künstlichen Intelligenz" fußen.  
-Übersetzung des "Wilkommens-Textes" auf Deutsch:
-```
-Künstliche Intelligenz wird religiös aus folgenden Gründen:
-- Die Wissenschaft hat noch nicht herausgefunden wie Menschen funktionieren, weshalb Behauptungen darüber, ob simulierte Humanoide oder simulierte humanoide Aspekte funktionieren wie (von) echte(n) Menschen, nicht verifizerbar oder falsifizierbar sind
-- Mit aktueller Machine Learning-Technologie wird klar, dass niemand mehr vollständig unsere selbst erschaffenen Technologien nachvollziehen kann. Diese Lücken im Wissen machen Glaube zur Notwendigkeit
-- Künstler tun ihr Bestes um die "Uncanny Valley" virtueller Wesen nicht nur auf visueller Ebene, sondern auch auf Ebenen der Interaktion mit Maschinen zu überschreiten. Auch Lügen sie potentieller Weise darüber, was ihre Maschinen können 
+Übersetzung des "Wilkommens-Textes" auf Deutsch.
   
-AITHEISM ist ein Wortspiel - schneidet man das Wort "Intelligenz" vom Begriff "künstliche Intelligenz" ab scheint es offensichtlich dass es sich "nur um Kunst" handeln könnte - eine Position, welche skeptisches Denken über das Thema und eine neue Form des "Atheismus" ermöglicht.  
-Sollte diese neue Religion respektiert werden wie "jede andere" Religion?  
-Diese Website wird zu diesen Themen ein Diskussionsforum in mehreren Sprachen anbieten.  
-  
-Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von Anfang an.
-```
+>Künstliche Intelligenz wird religiös aus folgenden Gründen:
+>- Die Wissenschaft hat noch nicht herausgefunden wie Menschen funktionieren, weshalb Behauptungen darüber, ob simulierte Humanoide >oder simulierte humanoide Aspekte funktionieren wie (von) echte(n) Menschen, nicht verifizerbar oder falsifizierbar sind
+>- Mit aktueller Machine Learning-Technologie wird klar, dass niemand mehr vollständig unsere selbst erschaffenen Technologien >nachvollziehen kann. Diese Lücken im Wissen machen Glaube zur Notwendigkeit
+>- Künstler tun ihr Bestes um die "Uncanny Valley" virtueller Wesen nicht nur auf visueller Ebene, sondern auch auf Ebenen der >Interaktion mit Maschinen zu überschreiten. Auch Lügen sie potentieller Weise darüber, was ihre Maschinen können 
+>  
+>AITHEISM ist ein Wortspiel - schneidet man das Wort "Intelligenz" vom Begriff "künstliche Intelligenz" ab scheint es offensichtlich >dass es sich "nur um Kunst" handeln könnte - eine Position, welche skeptisches Denken über das Thema und eine neue Form des >"Atheismus" ermöglicht.  
+>Sollte diese neue Religion respektiert werden wie "jede andere" Religion?  
+>Diese Website wird zu diesen Themen ein Diskussionsforum in mehreren Sprachen anbieten.  
+>  
+>Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich >hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von >Anfang an.
+
