@@ -36,7 +36,7 @@ Die Illusion der Menschlichkeit ist dadurch relativ einfach zu erreichen. Aufgru
 Elon Musks "AI" ([Link zum Video](https://www.youtube.com/watch?v=92tn67YDXg0)):  
 ![Elon Musks AI](dota2.png)  
 … Das ist nicht Kunst, das sind Lügen! Wer so etwas behauptet ist meines Erachtens nach entweder sehr dumm oder sehr dreist. Wer fähig ist mit Programmen wie Tensorflow Software aufzusetzen, eher Letzteres.  
-Kann etwas synthetisiert werden, von dem man nicht weiß, was es genau ist? Falls nicht, so ist die Aufgabe den Menschen nachzubauen eine unerfüllbare.  
+Kann etwas synthetisiert werden, von dem man nicht weiß, was es genau ist? Falls nicht, so ist die Aufgabe den Menschen nachzubauen noch lange eine unerfüllbare.  
 Ich möchte hier zu verstehen geben dass Boston Dynamics Roboter nicht gefährlich sind, weil sie menschlich sind, sondern nur, weil sie gefährlich sind.  
   
 So genannte "NPCs", "Non-playable Characters", sind virtuelle, interaktive Humanoide 3D Wesen aus Videospielen.  
