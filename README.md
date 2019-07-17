@@ -19,7 +19,11 @@ Wir wissen nicht wie wir malen. Diese Frage hat also ein für alle mal in meinem
 Es gibt keine künstliche Intelligenz, es ist unmöglich, und es ist dumm darüber zu sprechen, wenn nicht gemeint ist: 'Die Art intelligenten Verhaltens die wir erklärt haben, die wir so explizit ausdrücken können, dass wir sie selbst in Programmen beschreiben können, also komputable Funktionen.' - Aber Mathematiker wissen dass es viel mehr Funktionen in unserer Welt gibt als in der Computerwelt. Das ist kein Glaube, das ist ein mathematischer Beweis. Die Welt ist voller Funktionen, unendlich viele, nur eine kleine Anzahl davon sind 'computable'. Aber die 'non-computable' Funktionen sind unendlich, unendlich-fach mehr! Es gibt dort also keine Gefahr. Wir benutzen Maschinen, und was auch immer wir mit denen machen, das müssen sie tun. Selbst wenn ich nicht genau verstehe was mein Programm macht."  
 
 Pragmatisch gesehen ist die Technologie moderner „künstliche Intelligenz“, damit meine ich Mustererkennung durch geschickte Tabellenkalkulation und automatische Reproduktion ähnlicher Datensets wie mit dem Programm "[Tensorflow](https://www.tensorflow.org/)", so neu, spannend und unerforscht, dass sie für Künstler interessante Werkzeuge darstellen. In Aufrufen zu Künstlerwettbewerben zum Thema „künstliche Intelligenz“ von „ganz oben“ (zum Beispiel von Google) kann ein Versprechen dafür, die Medienkunst aus ihrer „Nische“ zu holen, verstanden werden.  
-Kann es sich erfüllen, wenn theoretisch klar wäre, dass "künstliche Intelligenz" unmöglich ist?
+Kann es sich erfüllen, wenn theoretisch klar wäre, dass "künstliche Intelligenz" unmöglich ist?  
+  
+Ich bringe die Begrifflichkeit "Dr. Frankensteinschen Motivation" an, um den Willen künstliche Humanoide zu erschaffen zu beschreiben.  
+Dr. Frankenstein war kein Autor und kein Künstler, und, obgleich im damaligen Roman die Elektrotechnik beschrieben wird um das Monster zu "beseelen", wäre er nach heutigem Stand  vielleicht eher als Gentechniker statt als Informations- oder Elektrotechniker beschrieben worden.  
+
 
 ## Virtuelle Humanoide
 Wo liegt der Unterschied zwischen virtuellen Charakteren, die dadurch, dass ihre Darstellungen von einem logischen System gesteuert werden, intelligent zu agieren erscheinen, und anderen fiktiven Charakteren wie Buchautoren, Puppenspieler oder Character-Designer sie erschaffen, welche nicht über ein solches System verfügen?  
@@ -174,8 +178,3 @@ Hiermit haben wir die Fähigkeit bewusst oder unterbewusst zu imitieren was ande
 Ich kenne zum Beispiel einige Menschen die es bevorzugen ihr Smartphone zu streicheln anstelle von anderen Menschen, oder sich in diesem Kommunikationssubstitut besser verstanden fühlen als von anderen Menschen, oder dieses Gerät als Ruheort nutzen.  
 Ich würde es bevorzugen mit echten Menschen zu arbeiten als schon wieder mit Puppen oder solchen Dingen, vor Allem nicht mit Maschinen, wie dieser Puppe hier.  
 Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönlich begegnen und einander näher kommen können, zum Beispiel durch das gemeinsame Spielen.  
-
----
-
-Ich nutze die Begrifflichkeit "Dr. Frankensteinschen Motivation" um den Willen künstliche Humanoide zu erschaffen zu beschreiben.  
-Dr. Frankenstein war kein Autor und kein Künstler, und, obgleich im damaligen Roman die Elektrotechnik beschrieben wird um das Monster zu "beseelen", wäre er nach heutigem Stand  vielleicht eher als Gentechniker statt als Informations- oder Elektrotechniker beschrieben worden.  
