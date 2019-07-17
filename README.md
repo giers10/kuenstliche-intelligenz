@@ -22,7 +22,7 @@ Durch das Herumstochern in unerforschten Gebieten der Natur werden Projektionsfl
 Die Illusion der Menschlichkeit ist dadurch relativ einfach zu erreichen. Aufgrund des Unwissens über das reale Vorbild müssen Glaubenssätze angenommen werden. Viele Bereiche des menschlichen Gehirns sind unerforscht, wie z.B. das Bewusstsein, das Vergessen, etc. Das macht die ganze Sache religiös. Das ist anders als die Illusion in Wesen der Kunst. Die Mutmaßung diese Formen der Kunst seien Natur machen den dreisten Unterschied. “Der Computer erinnert sich wirklich!” “Das ist echte Intelligenz!” “Diese Maschine hat ein Bewusstsein!” - Elon Musk sagte “Mit AI beschwören wir den Dämonen!” um darauf hin selbst eine "AI" programmieren zu lassen, die einen Computerspielcharakter in Form eines aus schwarz/rotem Rauch bestehendem, unheimlich böse aussehenden Computerspielcharakter steuert und auf einem großen Festival des Spieles gegen den amtierenden Weltmeister des Spieles (DotA 2) zu gewinnen -
 
 Elon Musks "AI" ([Link zum Video](https://www.youtube.com/watch?v=92tn67YDXg0)):  
-![Elon Musks AI](Resourcen/dota2.png)  
+![Elon Musks AI](dota2.png)  
 … Das ist nicht Kunst, das sind Lügen! Wer so etwas behauptet ist meines Erachtens nach entweder sehr dumm oder sehr dreist. Wer fähig ist mit Programmen wie Tensorflow Software aufzusetzen, eher Letzteres.  
 Kann etwas synthetisiert werden, von dem man nicht weiß, was es genau ist? Falls nicht, so ist die Aufgabe den Menschen nachzubauen eine unerfüllbare.  
 Ich möchte zu verstehen geben dass Boston Dynamics Roboter nicht gefährlich sind, weil sie menschlich sind, sondern nur, weil sie gefährlich sind.  
