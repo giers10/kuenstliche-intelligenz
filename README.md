@@ -163,7 +163,7 @@ Es ist kein Kunstwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz 
 ![Puppe](puppe.png)  
 Repository: https://giers10.uber.space/giers10/anti-art
 
-Durch zwei Servomotoren, welche von einem Mikrocontroller in zufälligen zeitlichen Sequenzen angesteuert werden, wird eine humanoide Marionette kontrolliert.   
+Durch zwei Servomotoren, welche von einem Mikrocontroller in unvorhersehbaren zeitlichen Sequenzen angesteuert werden, wird eine humanoide Marionette kontrolliert.   
 Auf der Black-Box befinden sich Sticker, welche den Hype um das Thema "KI" repräsentieren: Zitate aus "The Matrix", ein Terminator- so wie ein Elon Musk-Kopf, HAL 9000 usw.  
 Inspirierend hierfür war neben den oben genannten Aspekten, die Erkenntnis, dass der Kopf der Videospielfirma Nintendo, Shigeru Miyamoto, so wie der Kopf der bekannten Videospielserie "The Legend of Zelda" Eiji Aonuma nach eigenen Angaben leidenschaftliche Puppenspieler sind.  
 
