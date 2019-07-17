@@ -1,6 +1,6 @@
 # "Künstliche Intelligenz"
 ## Motivation
-Unzureichendes Bewusstsein darüber was künstliche Intelligenz ist erzeugt  ein Gefühl von "Mensch versus Maschine" und/oder macht  Interaktion mit Maschinen interessanter macht als mit Menschen.  
+Unzureichendes Bewusstsein darüber was "künstliche Intelligenz" ist erzeugt  ein Gefühl von "Mensch versus Maschine" und/oder macht  Interaktion mit Maschinen interessanter als mit Menschen.  
 ## Zum Begriff
 "Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind.  
 "Künstliche Intelligenz" sind zwei so diffuse Worte, dass der Bedeutung ihrer Kombination als Begriff alles unterstellt werden kann.  
