@@ -26,7 +26,7 @@ Ich bringe die Begrifflichkeit "Dr. Frankensteinschen Motivation" an, um den Wil
 Dr. Frankenstein war kein Autor und kein Künstler, und, obgleich im damaligen Roman die Elektrotechnik beschrieben wird um das Monster zu "beseelen", wäre er nach heutigem Stand  vielleicht eher als Gentechniker statt als Informations- oder Elektrotechniker beschrieben worden.  
 
 
-## Virtuelle Humanoide
+## Virtuelle Humanoide / "Homunkulus"
 Wo liegt der Unterschied zwischen virtuellen Charakteren, die dadurch, dass ihre Darstellungen von einem logischen System gesteuert werden, intelligent zu agieren erscheinen, und anderen fiktiven Charakteren wie Buchautoren, Puppenspieler oder Character-Designer sie erschaffen, welche nicht über ein solches System verfügen?  
 Google beauftragt Künstler von heute mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden ([Link](https://medium.com/artists-and-machine-intelligence/artists-machine-intelligence-grants-2019-request-for-proposals-7a91e73cf0a7)). Hier sollen wohl (auch) Computersysteme entstehen, welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
 Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen ("Watching AI Slowly Forget a Human Face Is Incredibly Creepy" - [Link](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)). Dies funktioniert, weil man nicht weiß, wie das natürliche Vorbild funktioniert.  
@@ -42,7 +42,12 @@ So genannte "NPCs", "Non-playable Characters", sind virtuelle, interaktive Human
 Spiele wie "Persona" oder ".hack" bieten Freundschaftssimulationen an mit solchen gescripteten 3D-Charakteren, welche unterschiedlich reagieren, zum Teil mit Zufallsfaktoren im Algorithmus, welcher Reaktionen der Charaktere auswählt.  
   
 Von hier aus kann die Frage nach virtuellen Humanoiden auch zu nicht-interaktiven Versionen dieser reichen, über Charaktere, welche durch Schauspieler verkörpert werden, gezeichnet sind oder, nicht visualisiert, durch das Lesen erfahrbar werden.  
-Ich bin sehr interessiert am Gespräch mit Authoren, welche sich Charaktere ausdenken, und Menschen mit Fantasiefreunden, da ich wissen möchte, wie sich diese Aktivität auf den eigenen Geist auswirkt.
+Ich bin sehr interessiert am Gespräch mit Authoren, welche sich Charaktere ausdenken, und Menschen mit Fantasiefreunden, da ich wissen möchte, wie sich diese Aktivität auf den eigenen Geist auswirkt.  
+In diesen Bereichen existiert das Thema des künstlichen Menschen, des "Homunkulus", schon ewig. Menschen wollen Menschen und Leben nicht nur auf natürlichem Wege, sondern auch künstlich erschaffen.  
+Nebenbei bemerkt sind wir nun durch die Gentechnik hierzu in der Lage.   
+Ich hoffe, selbst eine Pflanze, die rein synthetisches DNA in sich trägt und deren Gensequenzen von einer AI assembliert wurden, die bis sie zum Spross wurde im Reagenzglas lebte, die also zu 100% keine organischen Vorfahren / Erschaffer hat, ist Teil unserer Familie.  
+Auch eben jene künstlichen Charaktere, die von Autoren oder Character Designern entworfen wurden, sind ebenfalls Teil der Familie geworden, Fantasiefreunde zum Beispiel.  
+Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vorstufe zum simulierten Charakter. Ich meine mit simuliertem Charakter einen “NPC” oder Roboter – also eine “Menschsimulationen” die über die vorher angesprochenen Aspekte hinaus interaktiv ist. Hierüber wurde noch äußerst wenig gesprochen im Vergleich dazu, wie viel daran gearbeitet wird. Ich möchte meinen es sei mittlerweile sogar schon eine weitere Stufe der Künstlichkeit hinzugekommen, die erreicht wird, wenn die Interaktion unvorhersehbar wird. Erst diese Unvorhersehbarkeit lässt den simulierten Charakter lebendig erscheinen. Sie lässt sich durch Zufallsfaktoren oder unverständlich große Komplexität (z.B. bekannt von neuester “AI”-Technologie aber auch von Defekten (-> z.B. Glitch)) erzeugen. Mehr zur “Unvorhersehbarkeit” aka dem “verborgenen Kausalkettenglied” aka “Magie” hier. Auch durch diesen Komplex entsteht heutzutage immer öfter die Annahme so ein Wesen könnte bewusst oder gar lebendig sein.  
   
 ## Vilém Flusser über Schöpfung, Sünde und Nächstenliebe im jüdisch-/christlichen Menschenbild, dem daraus resultierenden Bilderverbot und Aktualität zu Zeiten des Internets (Gedächtnis)
 aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtube.com/watch?v=QbVW0hTkiAc)"  
@@ -140,12 +145,6 @@ Es ist kein Kunstwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz 
 Durch zwei Servomotoren, welche von einem Mikrocontroller in zufälligen zeitlichen Sequenzen angesteuert werden, wird eine humanoide Marionette kontrolliert.   
 Auf der Black-Box befinden sich Sticker, welche den Hype um das Thema "KI" repräsentieren: Zitate aus "The Matrix", ein Terminator- so wie ein Elon Musk-Kopf, HAL 9000 usw.  
 Inspirierend hierfür war neben den oben genannten Aspekten, die Erkenntnis, dass der Kopf der Videospielfirma Nintendo, Shigeru Miyamoto, so wie der Kopf der bekannten Videospielserie "The Legend of Zelda" Eiji Aonuma nach eigenen Angaben leidenschaftliche Puppenspieler sind.  
-
-### Homunkulus
-Das Thema des Homunkulus, des künstlichen Menschen, existiert schon ewig. Menschen wollen Menschen und Leben nicht nur auf natürlichem Wege, sondern auch künstlich erschaffen. Wir können das jetzt durch Gentechnik.  
-Ich hoffe, selbst eine Pflanze, die rein synthetisches DNA in sich trägt und deren Gensequenzen von einer AI assembliert wurden, die bis sie zum Spross wurde im Reagenzglas lebte, die also zu 100% keine organischen Vorfahren / Erschaffer hat, ist Teil unserer Familie. Künstliche Charaktere, die von Autoren oder Character Designern entworfen wurden, sind ebenfalls Teil der Familie geworden, Fantasiefreunde zum Beispiel.  
-
-Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vorstufe zum simulierten Charakter. Ich meine mit simuliertem Charakter einen “NPC” oder Roboter – also eine “Menschsimulationen” die über die vorher angesprochenen Aspekte hinaus interaktiv ist. Hierüber wurde noch äußerst wenig gesprochen im Vergleich dazu, wie viel daran gearbeitet wird. Ich möchte meinen es sei mittlerweile sogar schon eine weitere Stufe der Künstlichkeit hinzugekommen, die erreicht wird, wenn die Interaktion unvorhersehbar wird. Erst diese Unvorhersehbarkeit lässt den simulierten Charakter lebendig erscheinen. Sie lässt sich durch Zufallsfaktoren oder unverständlich große Komplexität (z.B. bekannt von neuester “AI”-Technologie aber auch von Defekten (-> z.B. Glitch)) erzeugen. Mehr zur “Unvorhersehbarkeit” aka dem “verborgenen Kausalkettenglied” aka “Magie” hier. Auch durch diesen Komplex entsteht heutzutage immer öfter die Annahme so ein Wesen könnte bewusst oder gar lebendig sein.  
 
 ## Projekt 3: Empathy
   
