@@ -1,4 +1,6 @@
 # "Künstliche Intelligenz"
+## Motivation
+Unzureichendes Bewusstsein darüber, was künstliche Intelligenz ist, welches ein Gefühl von "Mensch versus Maschine" erzeugt oder die Interaktion mit Maschinen spannender macht als mit Menschen.  
 ## Zum Begriff
 "Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind.  
 "Künstliche Intelligenz" sind zwei so diffuse Worte, dass der Bedeutung ihrer Kombination als Begriff alles unterstellt werden kann.  
@@ -176,3 +178,21 @@ Hiermit haben wir die Fähigkeit bewusst oder unterbewusst zu imitieren was ande
 Ich kenne zum Beispiel einige Menschen die es bevorzugen ihr Smartphone zu streicheln anstelle von anderen Menschen, oder sich in diesem Kommunikationssubstitut besser verstanden fühlen als von anderen Menschen, oder dieses Gerät als Ruheort nutzen.  
 Ich würde es bevorzugen mit echten Menschen zu arbeiten als schon wieder mit Puppen oder solchen Dingen, vor Allem nicht mit Maschinen, wie dieser Puppe hier.  
 Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönlich begegnen und einander näher kommen können, zum Beispiel durch das gemeinsame Spielen.  
+  
+## Projekt 4: aitheism.net
+  
+[http://www.aitheism.net](http://www.aitheism.net)
+Eine Informations- und Diskussionsplattform im Internet über neue religiöse Bewegungen, welche auf dem Mythos der "künstlichen Intelligenz" fußen.  
+Übersetzung des "Wilkommens-Textes" auf Deutsch:
+```
+Künstliche Intelligenz wird religiös aus folgenden Gründen:
+- Die Wissenschaft hat noch nicht herausgefunden wie Menschen funktionieren, weshalb Behauptungen darüber, ob simulierte Humanoide oder simulierte humanoide Aspekte funktionieren wie (von) echte(n) Menschen, nicht verifizerbar oder falsifizierbar sind
+- Mit aktueller Machine Learning-Technologie wird klar, dass niemand mehr vollständig unsere selbst erschaffenen Technologien nachvollziehen kann. Diese Lücken im Wissen machen Glaube zur Notwendigkeit
+- Künstler tun ihr Bestes um die "Uncanny Valley" virtueller Wesen nicht nur auf visueller Ebene, sondern auch auf Ebenen der Interaktion mit Maschinen zu überschreiten. Auch Lügen sie potentieller Weise darüber, was ihre Maschinen können 
+  
+AITHEISM ist ein Wortspiel - schneidet man das Wort "Intelligenz" vom Begriff "künstliche Intelligenz" ab scheint es offensichtlich dass es sich "nur um Kunst" handeln könnte - eine Position, welche skeptisches Denken über das Thema und eine neue Form des "Atheismus" ermöglicht.  
+Sollte diese neue Religion respektiert werden wie "jede andere" Religion?  
+Diese Website wird zu diesen Themen ein Diskussionsforum in mehreren Sprachen anbieten.  
+  
+Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von Anfang an.
+```
