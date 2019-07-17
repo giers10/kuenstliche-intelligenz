@@ -1,6 +1,6 @@
 # "Künstliche Intelligenz"
 ## Motivation
-Unzureichendes Bewusstsein darüber, was künstliche Intelligenz ist, welches ein Gefühl von "Mensch versus Maschine" erzeugt oder die Interaktion mit Maschinen spannender macht als mit Menschen.  
+Unzureichendes Bewusstsein darüber was künstliche Intelligenz ist erzeugt  ein Gefühl von "Mensch versus Maschine" und/oder macht  Interaktion mit Maschinen interessanter macht als mit Menschen.  
 ## Zum Begriff
 "Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind.  
 "Künstliche Intelligenz" sind zwei so diffuse Worte, dass der Bedeutung ihrer Kombination als Begriff alles unterstellt werden kann.  
@@ -36,8 +36,13 @@ Elon Musks "AI" ([Link zum Video](https://www.youtube.com/watch?v=92tn67YDXg0)):
 ![Elon Musks AI](dota2.png)  
 … Das ist nicht Kunst, das sind Lügen! Wer so etwas behauptet ist meines Erachtens nach entweder sehr dumm oder sehr dreist. Wer fähig ist mit Programmen wie Tensorflow Software aufzusetzen, eher Letzteres.  
 Kann etwas synthetisiert werden, von dem man nicht weiß, was es genau ist? Falls nicht, so ist die Aufgabe den Menschen nachzubauen eine unerfüllbare.  
-Ich möchte zu verstehen geben dass Boston Dynamics Roboter nicht gefährlich sind, weil sie menschlich sind, sondern nur, weil sie gefährlich sind.  
-
+Ich möchte hier zu verstehen geben dass Boston Dynamics Roboter nicht gefährlich sind, weil sie menschlich sind, sondern nur, weil sie gefährlich sind.  
+  
+So genannte "NPCs", "Non-playable Characters", sind virtuelle, interaktive Humanoide 3D Wesen aus Videospielen.  
+Spiele wie "Persona" oder ".hack" bieten Freundschaftssimulationen an mit solchen gescripteten 3D-Charakteren, welche unterschiedlich reagieren, zum Teil mit Zufallsfaktoren im Algorithmus, welcher Reaktionen der Charaktere auswählt.  
+  
+Von hier aus kann die Frage nach virtuellen Humanoiden auch zu nicht-interaktiven Versionen dieser reichen, über Charaktere, welche durch Schauspieler verkörpert werden, gezeichnet sind oder, nicht visualisiert, durch das Lesen erfahrbar werden.  
+Ich bin sehr interessiert am Gespräch mit Authoren, welche sich Charaktere ausdenken, und Menschen mit Fantasiefreunden, da ich wissen möchte, wie sich diese Aktivität auf den eigenen Geist auswirkt.
   
 ## Vilém Flusser über Schöpfung, Sünde und Nächstenliebe im jüdisch-/christlichen Menschenbild, dem daraus resultierenden Bilderverbot und Aktualität zu Zeiten des Internets (Gedächtnis)
 aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtube.com/watch?v=QbVW0hTkiAc)"  
