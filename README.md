@@ -126,6 +126,7 @@ Iris:
 
 Projektseite von "Iris": [Link](https://victorgiers.com/wp/content/project/talk/)  
 Internetseite von "Iris": [Link](victorgiers.com/iris)  
+Repository: https://giers10.uber.space/giers10/iris
 
 "Iris" ist unabhängig von Gerkzeuk. Die Software läuft auf jedem gängigen Computer / Smartphone. Sie wird Sie bei Ihrem Besuch um Zugriff auf die Kamera und das Mikrofon Ihres Computers bitten.  
 Der Kopf lässt sich drehen. Im Hintergrund sieht man eine Videoaufnahme des Bilderschaffungsprozesses von Gerkzeuk.  
@@ -139,7 +140,8 @@ Die ehemals autonom erzeugten und verkauften Bilder werden auf die Maschine proj
 Ausgehend von meinen Erkenntnissen zum Thema der "KI" und der virtuellen Humanoiden vom vorherigen Thema ist meine Motivation für diese Arbeit eine kunstkritische.  
 Es ist kein Kunstwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz ist Kunst.  
 
-![Puppe](puppe.png)
+![Puppe](puppe.png)  
+Repository: https://giers10.uber.space/giers10/anti-art
 
 Durch zwei Servomotoren, welche von einem Mikrocontroller in zufälligen zeitlichen Sequenzen angesteuert werden, wird eine humanoide Marionette kontrolliert.   
 Auf der Black-Box befinden sich Sticker, welche den Hype um das Thema "KI" repräsentieren: Zitate aus "The Matrix", ein Terminator- so wie ein Elon Musk-Kopf, HAL 9000 usw.  
@@ -185,6 +187,7 @@ Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönl
 ## Projekt 4: aitheism.net
   
 [http://www.aitheism.net](http://www.aitheism.net)  
+Repository: https://giers10.uber.space/giers10/aitheism  
 Eine Informations- und Diskussionsplattform im Internet über neue religiöse Bewegungen, welche auf dem Mythos der "künstlichen Intelligenz" fußen.  
 Übersetzung des "Wilkommens-Textes" auf Deutsch.
   
