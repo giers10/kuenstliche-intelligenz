@@ -50,8 +50,9 @@ Also, wir haben vor den Figuren von Pirandello den Vorteil, dass wir auf unseren
 
 #### Vom Sündenfall  
 "Aber diese surrealistische Geschichte hat verschiedene Haken. Einer davon ist:  
-Der Sura (das ist der Schöpfer der Absichtigen), der hat uns da in die Schöpfung hinein gesetzt, damit wir durch die Schöpfung schreiten. Aber wir haben einen Fehler begangen im so genannten Sündenfall, und wir sind uns des Authors irgendwie bewusst geworden, und wollen unseren eigenen Weg gehen.  
-Und seither sind wir in der verdammten Situation, dass wir JEDEN Falles der Welt verfallen. Wir können gar nicht zu Gott zurück. Aus dem Zustand des Pecare Posse (?) sind wir in den Zustand des Nonpecare Nonposse verfallen - wir können nichts als sündigen, und dem Schöpfer bleibt nichts übrig, als selbst Mensch zu werden, und dadurch die Sünden, unsere Sünden, auf sich zu nehmen, und uns in den Zustand des nicht-mehr-Sündigen (Karlheinz(?)Gönners(?))) einzuführen dank unserem Glauben, und dadurch können wir, ganz platonisch, der Schöpfung wieder den Rücken wenden und wir können uns den Strahlenden, der Gloriae, des paradisi Gloria zuwenden und heil, heilig dieser Schöpfung entkommen.  
+Der Sura (das ist der Schöpfer der Absichtigen), der hat uns da in die Schöpfung hinein gesetzt, damit wir durch die Schöpfung schreiten. Aber wir haben einen Fehler begangen, den so genannten Sündenfall, und wir sind uns des Authors irgendwie bewusst geworden, und wollen unseren eigenen Weg gehen.  
+Und seither sind wir in der verdammten Situation, dass wir JEDEN Falls der Welt verfallen.  
+Wir können gar nicht zu Gott zurück. Aus dem Zustand des Pecare Posse sind wir in den Zustand des Nonpecare Nonposse verfallen - wir können nichts als sündigen, und dem Schöpfer bleibt nichts übrig, als selbst Mensch zu werden, und dadurch die Sünden, unsere Sünden, auf sich zu nehmen, und uns in den Zustand des nicht-mehr-Sündigen Könnens einzuführen dank unserem Glauben, und dadurch können wir, ganz platonisch, der Schöpfung wieder den Rücken wenden und wir können uns den Strahlenden, der Gloriae, des paradisi Gloria zuwenden und heil, heilig dieser Schöpfung entkommen.  
 Sie würden sagen: "Das ist eine furchtbare Sache!" sobald sie den Glauben nicht mehr haben. Aber bedenken Sie einen seltsamen Aspekt dieser surrealistischen Geschichte, die ich Ihnen erzählt habe."
 
 #### Zur Nächstenliebe  
@@ -64,9 +65,9 @@ Das einzige Bild, das uns aus der Schöpfung zum Jenseits (Uram Habar) führt, d
 #### Zum Gedächtnis und der Datenspeicherung  
 "Ich möchte noch ein Wort sagen, da wir doch über Telematik und Informatik und solche Sachen sprechen.  
 Es gibt da auch eine seltsame Vorstellung des Gedächtnisses. Sowohl in der klassischen, wie auch in der jüdisch-christlichen Weltanschauung ist das Gedächtnis ein zentraler Begriff. In der Klassischen: Eine Mnemosyne. In der Jüdischen: Secher(?). Die klassische Idee der Mnemosyne ist, dass wir in unserem Inneren, in unserer Brust, die Erinnerung an die Ideen bewahren, und dass es Methoden gibt (die dialektische Methode) die aus diesem Speicher, der in uns ist, die Formen wieder heraus holen können. Und das ist die Grundlage der seltsamen Idee, dass wir einen Geist oder eine Seele haben. Das ist eigentlich nichts anderes als eine Reifikation des griechischen Begriffs der Speicherung von Formen.  
-Und im Jüdisch-Christlichen ist der Begriff des Gedächtnisses so: Für das Judentum ist der Tod eine Grenzsituation. Zum Unterschied vom Christentum glaubt das Judentum nicht, dass der Tod eine Reifeprüfung ist zum Eintritt ins ewige Leben, sondern, das Judentum sagt: "Der Tod ist eine Grenzsituation, über die wir nichts aussagen können. Dennoch gibt es eine Unsterblichkeit, nämlich: Wir sind im Gedächtnis des Anderen unsterblich." - Das Anerkennen des Anderen ist nichts anderes als der Versuch, im Anderen bewahrt zu werden, so, dass (und das ist die Frage der Verantwortung): Der Andere ist verantworlich für meine Unsterblichkeit, und ich bin Verantwortlich für seine Unsterblichkeit. Und in dieser gegenseitigen Verantwortung kann man sagen, dass der Andere meinen Segen, und ich den Segen des Anderen.  
-(?) "Dein Gedächtnis ist mein Segen."  
-Und das hat sehr viel mit Computern zu tun, und sehr viel mit theologischer Schaltung von Kabeln."
+Und im Jüdisch-Christlichen ist der Begriff des Gedächtnisses so: Für das Judentum ist der Tod eine Grenzsituation. Zum Unterschied vom Christentum glaubt das Judentum nicht, dass der Tod eine Reifeprüfung ist zum Eintritt ins ewige Leben, sondern, das Judentum sagt: "Der Tod ist eine Grenzsituation, über die wir nichts aussagen können. Dennoch gibt es eine Unsterblichkeit, nämlich: Wir sind im Gedächtnis des Anderen unsterblich." - Das Anerkennen des Anderen ist nichts anderes als der Versuch, im Anderen bewahrt zu werden, so, dass (und das ist die Frage der Verantwortung): Der Andere ist verantworlich für meine Unsterblichkeit, und ich bin Verantwortlich für seine Unsterblichkeit. Und in dieser gegenseitigen Verantwortung kann man sagen, dass der Andere mein Segen ist, und ich den Segen des Anderen.  
+/Sihranale(?) Berakhah/ "Dein Gedächtnis ist mein Segen."  
+Und das hat sehr viel mit Computern zu tun, und sehr viel mit dialogischer Schaltung von Kabeln."
 
 ## Projekt 1: Gerkzeuk / IO-Tools / Pepper's Ghost Kristalle / Iris
 Ich habe 2015 damit begonnen einen künstlichen "Künstler" zu bauen, also eine automatisch und per Zufallsfaktoren immer neue Bilder generierende Software und Hardware, welche Bilder aus dem Internet herunterlädt stark verfremdet (der Verfremdungsprozess ist einsehbar) und anschließend wieder ins Internet hochlädt und zum Verkauf anbietet.  
@@ -138,6 +139,26 @@ Ich hoffe, selbst eine Pflanze, die rein synthetisches DNA in sich trägt und de
 Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vorstufe zum simulierten Charakter. Ich meine mit simuliertem Charakter einen “NPC” oder Roboter – also eine “Menschsimulationen” die über die vorher angesprochenen Aspekte hinaus interaktiv ist. Hierüber wurde noch äußerst wenig gesprochen im Vergleich dazu, wie viel daran gearbeitet wird. Ich möchte meinen es sei mittlerweile sogar schon eine weitere Stufe der Künstlichkeit hinzugekommen, die erreicht wird, wenn die Interaktion unvorhersehbar wird. Erst diese Unvorhersehbarkeit lässt den simulierten Charakter lebendig erscheinen. Sie lässt sich durch Zufallsfaktoren oder unverständlich große Komplexität (z.B. bekannt von neuester “AI”-Technologie aber auch von Defekten (-> z.B. Glitch)) erzeugen. Mehr zur “Unvorhersehbarkeit” aka dem “verborgenen Kausalkettenglied” aka “Magie” hier. Auch durch diesen Komplex entsteht heutzutage immer öfter die Annahme so ein Wesen könnte bewusst oder gar lebendig sein.  
 
 ## Projekt 3: Empathy
+  
+Marina Abramovic machte die Performance "The Artist is Present", in der sie einfach an einem Tisch saß und auf Menschen wartete die auf sie zu kamen, sich zu ihr setzten und mit ihr Blickkontakt übten. Alles was sie dabei getan hatten war sich dadurch sich gegenseitig in die Augen zu sehen einander näher zu kommen!  
+Dem entgegen stelle ich die "Gatebox", was eine Maschine ist, welche aussieht wie eine Kaffemaschine mit einem kleinen projizierten Animecharakter herinnen, welches das Haus über "Internet of Things" steuern kann und, als wichtigsten Aspekt, mit dem Nutzer Kommuniziert. Es ist wie eine virtuelle Freundin (die in einer Kaffemaschine lebt), mit dem Nutzer über SMS kommuniziert, verliebt wirkt und so weiter.  
+Hierzu ein Vergleichsvideo zwischen den beiden Projekten: [YouTube](https://www.youtube.com/watch?v=e--SLvHRcEQ)  
+  
+Die Gatebox wird außerhalb von Japan nicht zum Verkauf angeboten, dennoch finde ich, dass wir darüber sprechen sollten, da ich den Eindruck habe, dass die Richtung dieser Entwicklung auch hier die selbe ist.  
+  
+  
+Nam June Paik veröffentlicht seit 1974 immer wieder "TV Buddhas" - Buddha-Figuren, die sich selbst im TV betrachten.  
+![TV Buddha](tvbuddha.jpg)  
+  
+In Canada wird "Compassion / Empathy" in der Schule unterrichtet. Lernen, wie man liebt. Sehr gut!  
+  
+[...] Hitler nutzte das Mitleid seiner Zuhörer um sie für sich zu gewinnen.[...]  
+  
+Affectiva Affdex ist eine Software, mit der Stimmungserkennung aus dem Gesicht des Betrachters / Benutzers abgelesen werden kann ("Aufnahme von Emotionsdaten").  
+[YouTube](https://www.youtube.com/watch?v=MZCNWWyHa98)
+  
+Lauren McCarthy untersucht in ihren Kunstprojekten mit Programmierungen / Gestaltungen soziale Interaktion, soziale Kontrolle, "social Anxiety" usw. [Link zu Lauren McCarthys Portfolio](http://lauren-mccarthy.com/)
+  
 Wie kann nun also der Fokus weg von der Maschine zurück auf die Menschen geführt werden?  
 Ausgehend von einem Workshop bei Jillian Scott haben Emma Zerial, Nadija Morenko und ich einige Konzepte zu diesem Thema gemacht mit einer allgemeineren grundlegenden Fragestellung ("Wie kann man Menschen Menschen gegenüber öffnen?").  
 Wie funktioniert dieser Fokus?  
@@ -147,8 +168,12 @@ Betrachtung von Spiegelneuronen (3D Rendering)
   
 Als interaktive WebGL-Applikation welche mit Webcam funktioniert / "spiegelt":  
 [Empathische Puppe 2 - https://www.victorgiers.com/puppet/](https://www.victorgiers.com/puppet/)  
-  
-
+   
+Dieses Puppenspiel ist inspiriert von den Spiegelneuronen.  Wir haben diese Neuronen in unseren Gehirnen, welche für unsere Empathie verantwortlich sind.  
+Hiermit haben wir die Fähigkeit bewusst oder unterbewusst zu imitieren was andere tun, vorranging Menschen oder Tiiere mit Gesicht, jedoch auch mit Dingen. Wir können hiermit prinzipiell alles als Teil von uns oder unserem Rudel wahrnehmen, wir können also alles lieben, was sehr schön ist. Wenn wir es aber vorziehen Dinge zu lieben statt Menschen halte ich dies nicht mehr für schön.  
+Ich kenne zum Beispiel einige Menschen die es bevorzugen ihr Smartphone zu streicheln anstelle von anderen Menschen, oder sich in diesem Kommunikationssubstitut besser verstanden fühlen als von anderen Menschen, oder dieses Gerät als Ruheort nutzen.  
+Ich würde es bevorzugen mit echten Menschen zu arbeiten als schon wieder mit Puppen oder solchen Dingen, vor Allem nicht mit Maschinen, wie dieser Puppe hier.  
+Wir haben aber auch einige Konzepte dafür entwickelt wie sich Menschen persönlich begegnen und einander näher kommen können, zum Beispiel durch das gemeinsame Spielen.  
 
 ---
 
