@@ -63,8 +63,7 @@ Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vo
 Luc Courchesne, "Portrait One":  
 ![Portrait One](portraitone.jpg)  
   
-Anime Waifu Pillow:  
-![Pillow](pillow.jpg)  
+  
   
 Dazu auch: ["Anon Marries his Waifu in VR" (YouTube)](https://www.youtube.com/watch?v=hTNYcnGv6JY)  
   
