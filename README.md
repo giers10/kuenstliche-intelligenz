@@ -2,7 +2,7 @@
 ## Motivation
 Unzureichendes Bewusstsein darüber was "künstliche Intelligenz" ist erzeugt  ein Gefühl von "Mensch versus Maschine" und/oder macht  Interaktion mit Maschinen interessanter als mit Menschen.  
 ## Zum Begriff
-"Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind.  
+"Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind (das macht auch Richard David Precht noch).  
 "Künstliche Intelligenz" sind zwei so diffuse Worte, dass der Bedeutung ihrer Kombination als Begriff alles unterstellt werden kann.  
 Was ist künstlich? Was ist Intelligenz? Beide Terme lassen auf keine fixe Idee eines natürlichen Dinges schließen.  
 Es gibt keinen keinen fixen Schwellenwert zwischen „natürlich“ und „künstlich“.  
