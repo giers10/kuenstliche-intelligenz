@@ -65,7 +65,7 @@ Luc Courchesne, "Portrait One":
 Anime Waifu Pillow:  
 ![Pillow](pillow.jpg)  
   
-Dazu auch: ["Anon Marries his Waifu in VR (YouTube)](https://www.youtube.com/watch?v=hTNYcnGv6JY)  
+Dazu auch: ["Anon Marries his Waifu in VR" (YouTube)](https://www.youtube.com/watch?v=hTNYcnGv6JY)  
   
 ## Vilém Flusser über Schöpfung, Sünde und Nächstenliebe im jüdisch-/christlichen Menschenbild, dem daraus resultierenden Bilderverbot und Aktualität zu Zeiten des Internets (Gedächtnis)
 aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtube.com/watch?v=QbVW0hTkiAc)"  
