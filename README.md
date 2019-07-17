@@ -15,7 +15,7 @@ Er gab hier einen fast 3-stündigen "Crash Course in Deep Learning", welcher seh
 Ich zitiere Frieder Nake vom Eyeo Festival 2014, frei übersetzt ([Link zum Video](https://vimeo.com/104315361)):  
 "Nachdem Max Bense und Georg Nees auf der ersten Computer Graphik Ausstellung 1965 in Stuttgart sprachen fragte ein Künstler aus dem Publikum:  
 'Können Sie die Maschine so malen lassen, wie ich es tue?'  
-Nees Antwortete nach kurzer Überlegung: 'Ja natürlich! Wenn Sie mir sagen, wie sie das machen.'
+Nees Antwortete nach kurzer Überlegung: 'Ja natürlich! Wenn Sie mir sagen, wie sie das machen.'  
 Wir wissen nicht wie wir malen. Diese Frage hat also ein für alle mal in meinem Leben die Frage nach der künstlichen Intelligenz geklärt.  
 Es gibt keine künstliche Intelligenz, es ist unmöglich, und es ist dumm darüber zu sprechen, wenn nicht gemeint ist: 'Die Art intelligenten Verhaltens die wir erklärt haben, die wir so explizit ausdrücken können, dass wir sie selbst in Programmen beschreiben können, also komputable Funktionen.' - Aber Mathematiker wissen dass es viel mehr Funktionen in unserer Welt gibt als in der Computerwelt. Das ist kein Glaube, das ist ein mathematischer Beweis. Die Welt ist voller Funktionen, unendlich viele, nur eine kleine Anzahl davon sind 'computable'. Aber die 'non-computable' Funktionen sind unendlich, unendlich-fach mehr! Es gibt dort also keine Gefahr. Wir benutzen Maschinen, und was auch immer wir mit denen machen, das müssen sie tun. Selbst wenn ich nicht genau verstehe was mein Programm macht."  
 
