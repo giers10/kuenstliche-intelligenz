@@ -39,7 +39,7 @@ Elon Musks "AI" ([Link zum Video](https://www.youtube.com/watch?v=92tn67YDXg0)):
 Kann etwas synthetisiert werden, von dem man nicht weiß, was es genau ist? Falls nicht, so ist die Aufgabe den Menschen nachzubauen noch lange eine unerfüllbare.  
    
 So genannte "NPCs", "Non-playable Characters", sind virtuelle, interaktive Humanoide 3D Wesen aus Videospielen.  
-Spiele wie "Persona" oder ".hack" bieten Freundschaftssimulationen an mit solchen gescripteten 3D-Charakteren, welche unterschiedlich reagieren, zum Teil mit Zufallsfaktoren im Algorithmus, welcher Reaktionen der Charaktere auswählt.  
+Spiele wie "Persona" oder ".hack" bieten Freundschaftssimulationen an mit solchen gescripteten 3D-Charakteren, welche unterschiedlich reagieren, zum Teil mit Zufallsfaktoren im Algorithmus, welcher Reaktionen der Charaktere "auswählt".  
 Von hier aus kann die Frage nach virtuellen Humanoiden auch zu nicht-interaktiven Versionen dieser reichen, über Charaktere, welche durch Schauspieler verkörpert werden, gezeichnet sind oder, nicht visualisiert, durch das Lesen erfahrbar werden.  
 Ich bin sehr interessiert am Gespräch mit Authoren, welche sich Charaktere ausdenken, und Menschen mit Fantasiefreunden, da ich wissen möchte, wie sich diese Aktivität auf den eigenen Geist auswirkt.  
 In diesen Bereichen existiert das Thema des künstlichen Menschen, des "Homunkulus", schon ewig. Menschen wollen Menschen und Leben nicht nur auf natürlichem Wege, sondern auch künstlich erschaffen.  
