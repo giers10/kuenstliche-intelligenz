@@ -133,7 +133,7 @@ Die ehemals autonom erzeugten und verkauften Bilder werden auf die Maschine proj
 
 ## Projekt 2: Ohne Titel
 Ausgehend von meinen Erkenntnissen zum Thema der "KI" und der virtuellen Humanoiden vom vorherigen Thema ist meine Motivation für diese Arbeit eine kunstkritische.  
-Es ist kein Kusntwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz ist Kunst.  
+Es ist kein Kunstwerk sondern Antikunst, vorrausgesetzt künstliche Intelligenz ist Kunst.  
 
 ![Puppe](puppe.png)
 
