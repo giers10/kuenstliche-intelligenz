@@ -1,7 +1,8 @@
 # "Künstliche Intelligenz"
 Für Marie. Meld' dich mal!
 ## Motivation
-- Die Aufgabenstellung eine humanoid wirkende Maschine ("interaktiver Character"), welche die uncanny Valley im Bereich der Interaktion zwischen Mensch und Maschine überwindet, spezifisch durch künstlich-mediative / künstlich-emphatische Funktionen, zu erzeugen, oder andere (vielleicht für Maschinen exklusive) Funktionen finden, welche die Maschine zum besseren Menschen macht
+- Die Aufgabenstellung eine humanoid wirkende Maschine ("interaktiver Character"), welche die uncanny Valley im Bereich der Interaktion zwischen Mensch und Maschine überwindet, spezifisch durch künstlich-mediative / künstlich-emphatische Funktionen, zu erzeugen
+- Weitere, vielleicht für Maschinen exklusive Funktionen finden, welche die Maschine zum besseren Menschen macht
 - Problem, dass unzureichendes Bewusstsein über Bedeutung von "künstlicher Intelligenz" ein Gefühl von "Mensch versus Maschine" und/oder Interaktion mit Maschinen interessanter als mit Menschen macht
 - Selbiges Problem durch unzureichendes Wissen über Wirkungsweisen interaktiver Kunst (von apparativer Kunst bis Videospiel)
 
