@@ -245,7 +245,7 @@ Es ist doch erstaunlich, wie viel Energie in die visuelle Erscheinung eines Char
   
 Mit "umdrehen" meine ich, dass sich hier eine ganz konkrete Möglichkeit der Entmystifizierung von AI vermute.  
 Nämlich beispielsweise durch das Prinzip, mit dem Mangazeichner bereits Ebola und ISIS verharmlost haben, in dem sie diesen Abstrakta Gesichter gaben.  
-![Ebola-Chan und Isis-Chan](ebola_isis.jpg)
+![Ebola-Chan und Isis-Chan](ebola_isis.jpeg)
   
 Ich möchte nicht über den verharmlosenden Effekt dessen streiten, sondern nur aufzeigen, dass er für falsche Mythen genutzt werden kann.  
 Spontan fallen mir als Anwendungsbeispiele ein: Chemtrail-Chan, Illuminati-Chan, Satan-Chan etc. - und eben spezifische AI-Chans, je nach zu persiflierender / demystifizierender Software.  
