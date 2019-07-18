@@ -4,7 +4,7 @@ Für Marie. Meld' dich mal!
 - Die Aufgabenstellung eine humanoid wirkende Maschine ("interaktiver Character"), welche die uncanny Valley im Bereich der Interaktion zwischen Mensch und Maschine überwindet, spezifisch durch künstlich-mediative / künstlich-emphatische Funktionen, zu erzeugen
 - Weitere, vielleicht für Maschinen exklusive Funktionen finden, welche die Maschine zum besseren Menschen macht
 - Problem, dass unzureichendes Bewusstsein über Bedeutung von "künstlicher Intelligenz" ein Gefühl von "Mensch versus Maschine" und/oder Interaktion mit Maschinen interessanter als mit Menschen macht
-- Selbiges Problem durch unzureichendes Wissen über Wirkungsweisen interaktiver Kunst (von apparativer Kunst bis Videospiel)
+- Selbiges Problem durch unzureichendes Wissen über Wirkungsweisen interaktiver Kunst (von apparativer Kunst bis Videospiel) und virtuellen Humanoiden (von durch Authoren erdachte Fantasiepersonen, Comic- oder Filmfiguren bis realen Robotern)
 
 ## Zum Begriff
 "Künstliche Intelligenz" und "Intelligenz" wird oft gleichgesetzt. Es wird beispielsweise oft nur von "intelligenten Maschinen" gesprochen, wenn eigentlich "künstlich intelligente Maschinen" gemeint sind.  
