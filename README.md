@@ -232,7 +232,9 @@ Eine Informations- und Diskussionsplattform im Internet über neue religiöse Be
 >  
 >Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von Anfang an.
 
-
-# Stash
-- Ist "künstliche Intelligenz" interaktive Kunst?
-- Essentiell: "Lebendigkeit" durch Zufallsparameter, Mythos der Person der Maschine durch Fehlen von Gesicht ...
+## Konzept: Faces
+Ausgehend von dem Problem, dass das Gesicht "Iris" als Persona für "Gerkzeuk" dieses entmystifiziert, lässt sich das ganze umdrehen.  
+Auch "Sophia" wirkt albern durch ihr Gesicht. Hätte sie keines wäre ihre Wirkung noch viel stärker. Die Weise auf die sie präsentiert wird macht sie direkter greifbar für ein breites Publikum, es schlägt den Zuschauern die uncanny Valley praktisch ins Gesicht.  
+  
+![Sophia](sophia.jpg)  
+  
