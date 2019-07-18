@@ -231,3 +231,7 @@ Eine Informations- und Diskussionsplattform im Internet über neue religiöse Be
 >  
 >Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von Anfang an.
 
+
+# Stash
+- Ist "künstliche Intelligenz" interaktive Kunst?
+- Essentiell: "Lebendigkeit" durch Zufallsparameter, Mythos der Person der Maschine durch Fehlen von Gesicht ...
