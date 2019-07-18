@@ -1,7 +1,7 @@
 # "Künstliche Intelligenz"
 Für Marie. Meld' dich mal!
 ## Motivation
-- Die Aufgabenstellung eine humanoid wirkende Maschine ("interaktiver Character"), welche die uncanny Valley im Bereich der Interaktion zwischen Mensch und Maschine überwindet, durch künstlich-mediative / künstlich-emphatische Funktionen zu erzeugen
+- Die Aufgabenstellung eine humanoid wirkende Maschine ("interaktiver Character"), welche die uncanny Valley im Bereich der Interaktion zwischen Mensch und Maschine überwindet, spezifisch durch künstlich-mediative / künstlich-emphatische Funktionen, zu erzeugen, oder andere (vielleicht für Maschinen exklusive) Funktionen finden, welche die Maschine zum besseren Menschen macht
 - Problem dass unzureichendes Bewusstsein über Bedeutung von "künstlicher Intelligenz" ein Gefühl von "Mensch versus Maschine" und/oder Interaktion mit Maschinen interessanter als mit Menschen macht
 
 ## Zum Begriff
@@ -39,7 +39,7 @@ Wenn man sich anguckt wie groß der Graben ist zwischen der Fähigkeit Go zu spi
 ## Virtuelle Humanoide / "Homunkulus"
 Wo liegt der Unterschied zwischen virtuellen Charakteren, die dadurch, dass ihre Darstellungen von einem logischen System gesteuert werden, intelligent zu agieren erscheinen, und anderen fiktiven Charakteren wie Buchautoren, Puppenspieler oder Character-Designer sie erschaffen, welche nicht über ein solches System verfügen?  
 Google beauftragt Künstler von heute mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden ([Link](https://medium.com/artists-and-machine-intelligence/artists-machine-intelligence-grants-2019-request-for-proposals-7a91e73cf0a7)). Hier sollen wohl (auch) Computersysteme entstehen, welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
-Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen ("Watching AI Slowly Forget a Human Face Is Incredibly Creepy" - [Link](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)). Dies funktioniert, weil man nicht weiß, wie das natürliche Vorbild funktioniert.  
+Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen. Dies funktioniert, weil man nicht weiß, wie das natürliche Vorbild funktioniert.  
 Durch das Herumstochern in unerforschten Gebieten der Natur werden Projektionsflächen für Interpretationen hervorgebracht. (Diese können die reale Forschung auch inspirieren.)  
 Die Illusion der Menschlichkeit ist dadurch relativ einfach zu erreichen. Aufgrund des Unwissens über das reale Vorbild müssen Glaubenssätze angenommen werden. Viele Bereiche des menschlichen Gehirns sind unerforscht, wie z.B. das Bewusstsein, das Vergessen, etc. - Das macht die ganze Sache religiös. Die Mutmaßung diese Formen der Kunst seien natürlich machen den dreisten Unterschied zu klassischen Illusionen von humanoiden Wesen in der Kunst. “Der Computer erinnert sich wirklich!” “Das ist echte Intelligenz!” “Diese Maschine hat ein Bewusstsein!” - Elon Musk sagte “Mit AI beschwören wir den Dämonen!” um darauf hin selbst eine "AI" programmieren zu lassen, die einen Computerspielcharakter in Form eines aus schwarz/rotem Rauch bestehendem, unheimlich böse aussehenden Computerspielcharakter steuert und auf einem großen Festival des Spieles gegen den amtierenden Weltmeister des Spieles (DotA 2) zu gewinnen -
 
@@ -62,10 +62,13 @@ Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vo
   
 Luc Courchesne, "Portrait One":  
 ![Portrait One](portraitone.jpg)  
+ 
+"Watching AI Slowly Forget a Human Face Is Incredibly Creepy" (Das Wort "Vergessen" als offene Lüge)  
+Vice [(Link)](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)) über https://aitold.me/about/  
+![Vorgeben die Ai könnte vergessen](ai-forgets.png)
   
   
-  
-Dazu auch: ["Anon Marries his Waifu in VR" (YouTube)](https://www.youtube.com/watch?v=hTNYcnGv6JY)  
+["Anon Marries his Waifu in VR" (YouTube)](https://www.youtube.com/watch?v=hTNYcnGv6JY)  
   
 ## Vilém Flusser über Schöpfung, Sünde und Nächstenliebe im jüdisch-/christlichen Menschenbild, dem daraus resultierenden Bilderverbot und Aktualität zu Zeiten des Internets (Gedächtnis)
 aus dem Vortrag "[Telematik - Verbündelung oder Vernetzung?](https://www.youtube.com/watch?v=QbVW0hTkiAc)"  
