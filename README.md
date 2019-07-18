@@ -232,9 +232,20 @@ Eine Informations- und Diskussionsplattform im Internet über neue religiöse Be
 >  
 >Kritisch: Die Nation / Kultur, welche die technologische Entwicklung in dem Bereich anführt, wird moralische Werte welche sich hieraus ableiten lassen werden global bestimmen. Deshalb sollten wir zusammen an diesem Glauben arbeiten, oder ihn vorwegnehmen, von Anfang an.
 
-## Konzept: Faces
-Ausgehend von dem Problem, dass das Gesicht "Iris" als Persona für "Gerkzeuk" dieses entmystifiziert, lässt sich das ganze umdrehen.  
-Auch "Sophia" wirkt albern durch ihr Gesicht. Hätte sie keines wäre ihre Wirkung noch viel stärker. Die Weise auf die sie präsentiert wird macht sie direkter greifbar für ein breites Publikum, es schlägt den Zuschauern die uncanny Valley praktisch ins Gesicht.  
+## Konzept: 
+"Sophia" wirkt albern durch ihr Gesicht. Hätte sie keines wäre ihre Wirkung noch viel stärker. Die Weise auf die sie präsentiert wird macht sie direkter greifbar für ein breites Publikum, es schlägt den Zuschauern die uncanny Valley praktisch ins Gesicht.  
   
 ![Sophia](sophia.jpg)  
+Was wäre wenn Sophia wie Siren die uncanny Valley durch photorealistische CGI hinter sich ließe?  
   
+![Siren](siren.jpg)  
+Was wäre, wenn sie gar kein Gesicht hätte?  
+  
+Es ist doch erstaunlich, wie viel Energie in die visuelle Erscheinung eines Characters gesteckt wird, während dessen Glaubhaftigkeit davon so wenig abhängt, im Vergleich zu Interaktion.
+  
+Mit "umdrehen" meine ich, dass sich hier eine ganz konkrete Möglichkeit der Entmystifizierung von AI vermute.  
+Nämlich beispielsweise durch das Prinzip, mit dem Mangazeichner bereits Ebola und ISIS verharmlost haben, in dem sie diesen Abstrakta Gesichter gaben.  
+![Ebola-Chan und Isis-Chan](ebola_isis.jpg)
+  
+Ich möchte nicht über den verharmlosenden Effekt dessen streiten, sondern nur aufzeigen, dass er für falsche Mythen genutzt werden kann.  
+Spontan fallen mir als Anwendungsbeispiele ein: Chemtrail-Chan, Illuminati-Chan, Satan-Chan etc. - und eben spezifische AI-Chans, je nach zu persiflierender / demystifizierender Software.  
