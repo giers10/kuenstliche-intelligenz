@@ -216,4 +216,4 @@ Nämlich beispielsweise durch das Prinzip, mit dem Mangazeichner bereits Ebola u
    
 Ich möchte nicht über den verharmlosenden Effekt dessen streiten, sondern nur aufzeigen, dass er für falsche Mythen genutzt werden kann.
 Spontan fallen mir als Anwendungsbeispiele ein: Chemtrail-Chan, Illuminati-Chan, Satan-Chan etc. - und eben spezifische AI-Chans, je nach zu persiflierender / demystifizierender Software.  
-Die Narretei eine Maschine als künstlich intelligenz, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen fällt sofort auf, wenn man ihr ein Gesicht gibt.
+Die Narretei eine Maschine als künstlich intelligent, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen fällt sofort auf, wenn man ihr ein Gesicht gibt.
