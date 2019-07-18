@@ -60,11 +60,11 @@ Eine Beschreibung, Zeichnung und/oder Animation eines Charakters sehe ich als Vo
 
 ### Weitere Beispiele
   
-Luc Courchesne, "Portrait One":  
+Luc Courchesne, "Portrait One" (1990):  
 ![Portrait One](portraitone.jpg)  
  
 "Watching AI Slowly Forget a Human Face Is Incredibly Creepy" (Das Wort "Vergessen" als offene Lüge)  
-Vice [(Link)](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)) über https://aitold.me/about/  
+Vice [(Link)](https://www.vice.com/en_us/article/evym4m/ai-told-me-human-face-neural-networks)) über https://aitold.me/about/ (2019)  
 ![Vorgeben die Ai könnte vergessen](ai-forgets.png)
   
   
