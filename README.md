@@ -147,7 +147,7 @@ Der Mensch stark dazu veranlagt ist Menschen zu erkennen, mit Menschen zu intera
 
 So kam es immer noch nicht zur geplanten Ausstellung. Das Projekt konnte ohne Gesicht nicht fertig werden.  
 
-Nun habe ich mich Rahmen des Masterstudiums doch dazu bewegt das Projekt abzuschließen, in dem ich der Maschine doch, wenn auch nur ein einziges Mal, ein Gesicht und einen Namen gab.  
+Nun habe ich mich Rahmen des Masterstudiums doch dazu bewegt das Projekt abzuschließen, in dem ich der Maschine doch eben doch ein Gesicht und einen Namen gab, um praktisch zu erfahren, warum mein Vater mir dies konkret verboten hatte, und um das Projekt endlich abzuschließen.  
 Iris:  
 
 ![Iris von Gerkzeuk](iris.png)
