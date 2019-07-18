@@ -137,7 +137,13 @@ Was können Motivationen sein und was sind die Auswirkungen im Künstler davon, 
 - Das Interesse an echten Menschen reduziert sich durch die Wahrnehmung künstlicher Menschen (Trugbildern).  
 - Das Erstellen von Götzen / Idolen / Fetischen ist das unbewusste Externalisieren von Teilen der eigenen Person, welche dann von der Person selbst angebetet werden.
 - Der Duden über den Begriff "Feitsch": 1. ein Gegenstand, dem man magische Kräfte zuschreibt. “die Verehrung eines Fetischs” 2. ein Gegenstand, der jmdn. in sexuelle Erregung versetzt.
+  
+Die Frage, welche ich bis heute außer Acht lies, war auch:  
+Was bewirkt es im Rezipienten, ein künstliches Gesicht zu sehen?  
+- Ein Abstraktum zu personifizieren nimmt ihm viel Reiz - man ist nicht mehr dazu angehalten, die eigene Fantasie verwenden zu müssen, und aus mysteriösem Schemen wird plumpe Zeichentrickfigur o.Ä. 
+  
 Der Mensch stark dazu veranlagt ist Menschen zu erkennen, mit Menschen zu interagieren, Menschen zu machen, oder zumindest etwas, was als Menschenhaft identifiziert werden kann. Diese immer selben Lieder wurden jedoch in bekannten Seifenopern bereits vielfach ausgiebig behandelt.  
+  
 
 So kam es immer noch nicht zur geplanten Ausstellung. Das Projekt konnte ohne Gesicht nicht fertig werden.  
 
