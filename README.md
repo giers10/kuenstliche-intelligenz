@@ -44,7 +44,7 @@ Wenn man sich anguckt wie groß der Graben ist zwischen der Fähigkeit Go zu spi
 
 ## NPC's
 Über interaktive “Menschsimulationen” wurde noch wenig geschrieben im Vergleich dazu, wie viel daran gearbeitet wird.  
-"Non-playable Characters", sind virtuelle, interaktive, meist  humanoide, meist zwei- oder dreidimensional dargestellte Wesen aus Videospielen.  
+"Non-playable Characters" sind virtuelle, interaktive, meist  humanoide, meist zwei- oder dreidimensional dargestellte Wesen aus Videospielen.  
 Spiele wie "Persona" oder ".hack" bieten Freundschaftssimulationen mit gescripteten 3D-Charakteren an, welche unterschiedlich reagieren, zum Teil mit Zufallsfaktoren im Algorithmus, welcher Reaktionen der Charaktere unvorhersehbar "auswählt".  
 Die Interaktion mit NPC's wird unvorhersehbarer. Zufallsfaktoren, undurchsichtig große Komplexität, wie sie durch das Trainieren eines künstlichen neuronalen Netzes erzeugt werden kann, und Defekte (z.B. Glitches) lassen sie lebendiger erscheinen.  
   
