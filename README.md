@@ -55,13 +55,12 @@ Es sollte aufgeklärt werden, dass ein technisch gesteuertes virtuelles Wesen ni
 ## "Homunkulus"
 Das Thema des "Homunkulus" existiert schon scheinbar ewig. Mit neuen Praktiken der Gentechnik sind wir dazu real in der Lage einen künstlichen Menschen zu erzeugen.  
 Einen Schritt zurück sehen wir jetzt dass selbst eine Pflanze, die rein synthetisches DNA in sich trägt und deren Gensequenzen von einer AI assembliert wurde, die, bis sie zum Spross heran wuchs, im Reagenzglas lebte, die also zu 100% keine organischen Vorfahren / Erschaffer hat, dafür keine Diskriminierung erfährt.  
-
+  
+## Projekte
 ### Projekt 1
   
 ![Gerkzeuk](gerkzeuk.png)  
 Projekdokumentation: https://victorgiers.com/project/gerkzeuk/  
-
-
 
 ### Projekt 2
   
