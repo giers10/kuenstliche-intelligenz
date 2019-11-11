@@ -12,6 +12,12 @@ Google beauftragt Künstler via Ausschreibungen mit künstlichen Charakteren die
 Wo liegen die Unterschiede zwischen virtuellen Charakteren welche durch Software (oder sonstige Apparatur) intelligent agierend erscheinen, und fiktiven Charakteren wie sie von Buchautoren, Puppenspielern oder Character-Designern erschaffen werden, welche nicht über ein solches System verfügen?  
 
 ## Missverständnisse
+Viele Bereiche des menschlichen Gehirns sind unerforscht, wie z.B. das Bewusstsein, das Vergessen, etc.  
+Diese zu simulieren sorgt für reisserische Überschriften: “Dieser Computer kann sich erinnern!” “Das ist echte Intelligenz!” “Die Maschine hat ein Bewusstsein!”  
+Elon Musk sagte “Mit AI beschwören wir den Dämonen!” um darauf hin selbst eine "AI" programmieren zu lassen, die einen Computerspiel-charakter in Form eines unheimlich böse aussehenden Dämons des Spieles DotA 2 steuert, und auf einem großen Festival („The International 2017“) gegen den amtierenden Weltmeister des Spieles vor sehr viel jungem Publikum gewann.  
+Elon Musks Darstellung von "AI":  
+![Elon Musks AI](dota2.png)  
+  
 Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen. Dies funktioniert deshalb, weil man nicht weiß, wie das natürliche Vorbild (der Mensch) funktioniert.  
 Durch das Herumstochern in unerforschten Gebieten der Natur werden breite Projektionsflächen für Interpretationen hervorgebracht (welche die Forschung auch inspirieren können).  
   
@@ -21,11 +27,6 @@ In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei m
 „Künstliche Intelligenz" ist auch deshalb wieder groß im Gespräch weil automatisch generierte Algorithmen absolut nicht mehr nachvollziehbar sein können. Theoretisch sind zwar auch hochkomplexe erlernte Softwaremodelle „reverse-engineer“-bar, die Praxis zeigt jedoch wahrscheinlich schon immer dass von Menschen gemachte logische Systeme für sie selbst oft nicht mehr nachvollziehbar sind. Viele verstehen das jetzt erst.  
  
 Unter künstlerischen Aspekten ist die Illusion einer „Menschlichkeit“ im Kunstwerk durch diese Faktoren erreichbar.  
-Viele Bereiche des menschlichen Gehirns sind unerforscht, wie z.B. das Bewusstsein, das Vergessen, etc.  
-Diese zu simulieren sorgt für reisserische Überschriften: “Dieser Computer kann sich erinnern!” “Das ist echte Intelligenz!” “Die Maschine hat ein Bewusstsein!”  
-Elon Musk sagte “Mit AI beschwören wir den Dämonen!” um darauf hin selbst eine "AI" programmieren zu lassen, die einen Computerspiel-charakter in Form eines unheimlich böse aussehenden Dämons des Spieles DotA 2 steuert, und auf einem großen Festival („The International 2017“) gegen den amtierenden Weltmeister des Spieles vor sehr viel jungem Publikum gewann.  
-Elon Musks Darstellung von "AI":  
-![Elon Musks AI](dota2.png)  
 
 ### Frieder Nake
 Zitat von Frieder Nake auf dem Eyeo Festival 2014, frei übersetzt:  
