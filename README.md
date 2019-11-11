@@ -7,7 +7,7 @@
 
   
 ## Virtuelle Humanoide
-Google beauftragt Künstler via Ausschreibungen mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden. Hier sollen) Systeme entstehen welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
+Google beauftragt Künstler via Ausschreibungen mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden. Hier sollen Systeme entstehen welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
 
 Wo liegen die Unterschiede zwischen virtuellen Charakteren welche durch Software (oder sonstige Apparatur) intelligent agierend erscheinen, und fiktiven Charakteren wie sie von Buchautoren, Puppenspielern oder Character-Designern erschaffen werden, welche nicht über ein solches System verfügen?  
 
