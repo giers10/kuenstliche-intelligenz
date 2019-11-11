@@ -14,9 +14,8 @@ Wo liegen die Unterschiede zwischen virtuellen Charakteren welche durch Software
 ## Missverständnisse
 Alexa zeigt Fehlerhaftigkeiten, die sie in der uncanny Valley verbleiben lässt. Gleichzeitig bewerkstelligen es einzelne Künstler mit individuellen Projekten Arbeiten dieser Art voll menschlich wirken zu lassen. Dies funktioniert deshalb, weil man nicht weiß, wie das natürliche Vorbild (der Mensch) funktioniert.  
 Durch das Herumstochern in unerforschten Gebieten der Natur werden breite Projektionsflächen für Interpretationen hervorgebracht (welche die Forschung auch inspirieren können).  
-Wir sind dazu geneigt Eigenschaften von Apparaten metaphorisch zu beschreiben. Strom “fließt”.  
-Für den technischen Wissenschaftszweig "computational neuro science" generiert dies Missverständnisse, teilt er sich doch fast den gleichen Namen wie die "neuro science" aus Biologie und Psychologie.  
-In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei mal vier Centimeter Fläche, und die sind überall um uns herum. Da blickt kaum jemand mehr durch.  
+Wir sind dazu geneigt Eigenschaften von Apparaten metaphorisch zu beschreiben. Strom “fließt”. Für den technischen Wissenschaftszweig "computational neuro science" generiert dies Missverständnisse, teilt er sich doch fast den gleichen Namen wie die "neuro science" aus Biologie und Psychologie.  
+In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei mal vier Centimeter Fläche. Da blickt kaum jemand mehr durch.  
 „Künstliche Intelligenz" ist auch deshalb wieder groß im Gespräch weil automatisch generierte Algorithmen absolut nicht mehr nachvollziehbar sein können. Theoretisch sind zwar auch hochkomplexe erlernte Softwaremodelle „reverse-engineer“-bar, die Praxis zeigt jedoch wahrscheinlich schon immer dass von Menschen gemachte logische Systeme für sie selbst oft nicht mehr nachvollziehbar sind. Viele verstehen das jetzt erst.  
 In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei mal vier Centimeter Fläche, und die sind überall um uns herum. Da blickt kaum jemand mehr durch.
  
