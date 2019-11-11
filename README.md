@@ -123,4 +123,4 @@ Mangazeichner haben Ebola und ISIS verharmlost indem sie diesen Abstrakta Gesich
 Wie könnte man Chemtrail-Chan, Illuminati-Chan, Satan-Chan, Facebook-Chan etc. nutzen?  
 Einerseits wird ein Ding (Abstraktum, Ungewisses, AI) greifbarer wenn man ihm mit einem Gesicht ausstattet.  
 Die Narretei eine Maschine als künstlich intelligent, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen könnte so sichtbar werden.  
-Es könnte aber auch die "Lüge" verstärken oder die Menschlichkeit der "AI" gar erst glaubhaft machen.
+Andererseits könnte es aber auch die "Lüge" verstärken oder die Menschlichkeit der "AI" gar erst glaubhaft machen.
