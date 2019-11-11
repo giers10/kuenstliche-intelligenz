@@ -1,6 +1,6 @@
 ## Motivation
-- Humanoid wirkende Maschine ("interaktiver Character") erzeugen mit Fokus auf den Bereich Interaktion zwischen Mensch und Maschine, spezifisch durch künstlich-mediative / künstlich-emphatische Funktionen
-- Funktionen finden welche die Maschine als den „besseren Menschen“ wirken lässt  
+- Humanoid wirkende Maschine ("interaktiver Character") erzeugen mit Fokus auf den Bereich Interaktion zwischen Mensch und Maschine spezifisch durch mediative / emphatische Funktionen
+- Funktionen finden welche die Maschine als den „besseren Menschen“ wirken lassen  
 - Über die genauen Bedeutungen der Begriffe "künstlich" und "Intelligenz" wird gestritten. Kann synthetisiert werden was nicht begriffen ist?  
 - Mangelndes Bewusstsein über Möglichkeiten "künstlicher Intelligenz" und interaktiver Kunst (apparative Kunst bis Videospiel) so wie virtueller Humanoider (von Autoren erdachte Phantasiefiguren, Personen aus Comic oder Film bis realer Roboter) führt zu Missverständnissen, kann ein Gefühl von "Mensch versus Maschine" erzeugen und / oder Interaktion mit Technik interessanter als Interaktion unter Menschen erscheinen lassen  
 
