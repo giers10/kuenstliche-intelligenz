@@ -62,6 +62,7 @@ Das Erstellen von Götzen / Idolen / Fetischen ist das unbewusste Externalisiere
 Was können Motivationen sein und was sind die Auswirkungen im Künstler davon, einen künstlichen Charakter zu machen? Und was bewirkt es, ein unechtes Gesicht zu sehen? Was bewirkt es im Rezipienten, ein künstliches Gesicht zu sehen?  
 Ein Abstraktum zu personifizieren nimmt diesem viel Reiz - man ist nicht mehr dazu angehalten, die eigene Phantasie zu verwenden, wodurch anstatt des mysteriösem Schemen, dem „Fantastischem“, welches der Rezipient selbst macht, eine plumpe Konkretheit gegen wird (z.B. Zeichentrickfigur), welche zudem immer „schwächer“ als ein reales Gesicht, z.B. aufgrund fehlender Mikrogesten usw.  
 "Sophia" wirkt albern durch ihr Gesicht. Hätte sie keines, so wäre ihre Wirkung noch viel stärker. Aber die Weise, auf die sie präsentiert wird, macht sie direkter greifbar für ein breites Publikum, es schlägt den Zuschauern die uncanny Valley praktisch ins Gesicht.  
+  
 ![Sophia](sophia.jpg)  
 Was wäre, wenn Sophia wie Siren die uncanny Valley durch photorealistische CGI hinter sich ließe? 
 ![Siren](siren.jpg)  
