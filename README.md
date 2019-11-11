@@ -5,7 +5,7 @@
 - Mangelndes Bewusstsein über Möglichkeiten "künstlicher Intelligenz" und interaktiver Kunst (apparative Kunst bis Videospiel) so wie virtueller Humanoider (von Autoren erdachte Phantasiefiguren, Personen aus Comic oder Film bis realer Roboter) führt zu Missverständnissen, kann ein Gefühl von "Mensch versus Maschine" erzeugen und / oder Interaktion mit Technik interessanter als Interaktion unter Menschen erscheinen lassen  
 
   
-## Künstlich intelligenze virtuelle Humanoide und damit verbundene Missverständnisse
+## Künstlich intelligente virtuelle Humanoide und damit verbundene Missverständnisse
 Google beauftragt Künstler via Ausschreibungen mit künstlichen Charakteren die uncanny Valley nicht nur auf graphischer Ebene, sondern auch auf Ebene der Interaktion zu überwinden. Hier sollen Systeme entstehen welche so reagieren und/oder agieren können, dass sie menschlich wirken.  
 
 Wo liegen die Unterschiede zwischen virtuellen Charakteren welche durch Software (oder sonstiger Apparatur) intelligent agierend erscheinen, und fiktiven Charakteren wie sie von Buchautoren, Puppenspielern oder Character-Designern erschaffen werden, welche nicht über ein solches System verfügen?  
