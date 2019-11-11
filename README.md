@@ -117,9 +117,10 @@ Was wäre, wenn sie gar kein Gesicht hätte?
    
 Es ist erstaunlich, wie viel Energie in die visuelle Erscheinung eines Characters gesteckt wird, während dessen Glaubhaftigkeit davon so wenig abhängt, im Vergleich zu Interaktion.  
   
-Ich vermute in Gesichtern eine ganz konkrete Möglichkeit der Entmystifizierung von „AI“.  
-Nämlich beispielsweise durch das Prinzip, mit dem Mangazeichner bereits Ebola und ISIS verharmlost haben, in dem sie diesen Abstrakta Gesichter gaben.  
+Mangazeichner haben Ebola und ISIS verharmlost indem sie diesen Abstrakta Gesichter gaben, "Ebola-Chan" und "ISIS-Chan".  
 ![Ebola-Chan und Isis-Chan](ebola_isis.jpeg)  
    
 Wie könnte man Chemtrail-Chan, Illuminati-Chan, Satan-Chan, Facebook-Chan etc. nutzen?  
-Fällt die Narretei eine Maschine als künstlich intelligent, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen nicht auf, wenn man ihr ein sichtbar unechtes Gesicht gibt?
+Einerseits wird ein Ding (Abstraktum, Ungewisses, AI) greifbarer wenn man ihm mit einem Gesicht ausstattet.  
+Die Narretei eine Maschine als künstlich intelligent, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen könnte so sichtbar werden.  
+Es könnte aber auch die "Lüge" verstärken oder die Menschlichkeit der "AI" gar erst glaubhaft machen.
