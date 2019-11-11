@@ -121,5 +121,5 @@ Ich vermute in Gesichtern eine ganz konkrete Möglichkeit der Entmystifizierung 
 Nämlich beispielsweise durch das Prinzip, mit dem Mangazeichner bereits Ebola und ISIS verharmlost haben, in dem sie diesen Abstrakta Gesichter gaben.  
 ![Ebola-Chan und Isis-Chan](ebola_isis.jpeg)  
    
-Wie könnte man Chemtrail-Chan, Illuminati-Chan, Satan-Chanm, Facebook-Chan etc. nutzen? 
+Wie könnte man Chemtrail-Chan, Illuminati-Chan, Satan-Chan, Facebook-Chan etc. nutzen?  
 Fällt die Narretei eine Maschine als künstlich intelligent, emotional, bewusst, sich-erinnernd, lebendig etc. zu bezeichnen nicht sofort auf, wenn man ihr ein Gesicht gibt?
